@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Dashboard | Nidmegent Member Portal</title><link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="layout">
+    <aside class="sidebar"><a class="brand" href="index.html">NIDMEGENT<span>MEMBER PORTAL</span></a>
+      <nav id="navigation">
+        <a class="active" href="index.html">Dashboard</a><a href="mypage.html">My Page</a>
+        <a href="forms.html">Forms</a><a href="pay.html">Payments</a><a href="price.html">Member Benefits</a>
+        <a data-role="admin" href="memberlist.html">Member List</a><a data-role="owner" href="omemberlist.html">Owner Management</a>
+      </nav>
+      <button id="logoutButton" class="button secondary">ログアウト</button>
+    </aside>
+    <main class="main"><header class="topbar"><div><small>MEMBER PORTAL</small><h1>Dashboard</h1></div><span id="roleBadge" class="badge">確認中</span></header>
+      <section class="welcome panel"><p class="eyebrow">WELCOME BACK</p><h2 id="displayName">読み込み中...</h2><p id="memberMeta" class="muted">メンバー情報を取得しています。</p></section>
+      <section class="grid">
+        <a class="tile" href="mypage.html"><b>MY PAGE</b><span>登録情報を確認</span></a>
+        <a class="tile" href="forms.html"><b>FORMS</b><span>大会・イベント申請</span></a>
+        <a class="tile" href="pay.html"><b>PAYMENTS</b><span>報酬・支払状況</span></a>
+        <a class="tile" href="price.html"><b>MEMBER BENEFITS</b><span>所属者特典</span></a>
+      </section>
+      <p id="statusMessage" class="notice" aria-live="polite"></p>
+    </main>
+  </div><script type="module" src="js/dashboard.js"></script>
+</body></html>
